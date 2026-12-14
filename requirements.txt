@@ -1,0 +1,10 @@
+# Versions of the notebook run that saved the models (metadata.json "versions"),
+# so the saved combined Random Forests load exactly as they were written.
+scikit-learn==1.6.1
+joblib==1.6.0
+pandas==2.2.3
+numpy==2.4.6
+scipy>=1.14,<2
+# Interface
+streamlit==1.67.0
+plotly>=5.24,<7
