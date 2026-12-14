@@ -1,0 +1,67 @@
+model,position,feature,group,unit,description
+combined_rf_oil,0,hrs,operating condition,h,on-stream hours of the day
+combined_rf_oil,1,cum_hrs,well history,h,"cumulative on-stream hours, including today"
+combined_rf_oil,2,choke,operating condition,%,choke opening
+combined_rf_oil,3,whp,operating condition,bar,wellhead pressure
+combined_rf_oil,4,wht,operating condition,degC,wellhead temperature
+combined_rf_oil,5,dp_choke,operating condition,bar,pressure drop across the choke
+combined_rf_oil,6,oil_lag1_noil,oil history (lags),-,"oil volume of day t-1 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,7,oil_lag2_noil,oil history (lags),-,"oil volume of day t-2 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,8,oil_lag3_noil,oil history (lags),-,"oil volume of day t-3 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,9,oil_lag4_noil,oil history (lags),-,"oil volume of day t-4 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,10,oil_lag5_noil,oil history (lags),-,"oil volume of day t-5 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,11,oil_lag6_noil,oil history (lags),-,"oil volume of day t-6 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,12,oil_lag7_noil,oil history (lags),-,"oil volume of day t-7 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,13,oil_lag8_noil,oil history (lags),-,"oil volume of day t-8 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,14,oil_lag9_noil,oil history (lags),-,"oil volume of day t-9 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,15,oil_lag10_noil,oil history (lags),-,"oil volume of day t-10 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,16,wat_lag1_noil,water history (lags),-,"water volume of day t-1 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,17,wat_lag2_noil,water history (lags),-,"water volume of day t-2 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,18,wat_lag3_noil,water history (lags),-,"water volume of day t-3 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,19,wat_lag4_noil,water history (lags),-,"water volume of day t-4 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,20,wat_lag5_noil,water history (lags),-,"water volume of day t-5 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,21,wat_lag6_noil,water history (lags),-,"water volume of day t-6 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,22,wat_lag7_noil,water history (lags),-,"water volume of day t-7 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,23,wat_lag8_noil,water history (lags),-,"water volume of day t-8 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,24,wat_lag9_noil,water history (lags),-,"water volume of day t-9 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,25,wat_lag10_noil,water history (lags),-,"water volume of day t-10 divided by the last oil rate (a rate in Sm3 per 24 on-stream hours, floored at 5.0), capped at 10"
+combined_rf_oil,26,inj,field support,Sm3,water volume injected by F-4 + F-5 on that day
+combined_rf_oil,27,inj_7d,field support,Sm3,mean of the daily injected volumes of the previous 7 days
+combined_rf_oil,28,is_F-1 C,well indicator,0/1,1 if the day belongs to well F-1 C
+combined_rf_oil,29,is_F-11,well indicator,0/1,1 if the day belongs to well F-11
+combined_rf_oil,30,is_F-12,well indicator,0/1,1 if the day belongs to well F-12
+combined_rf_oil,31,is_F-14,well indicator,0/1,1 if the day belongs to well F-14
+combined_rf_oil,32,is_F-15 D,well indicator,0/1,1 if the day belongs to well F-15 D
+combined_rf_wat,0,hrs,operating condition,h,on-stream hours of the day
+combined_rf_wat,1,cum_hrs,well history,h,"cumulative on-stream hours, including today"
+combined_rf_wat,2,choke,operating condition,%,choke opening
+combined_rf_wat,3,whp,operating condition,bar,wellhead pressure
+combined_rf_wat,4,wht,operating condition,degC,wellhead temperature
+combined_rf_wat,5,dp_choke,operating condition,bar,pressure drop across the choke
+combined_rf_wat,6,oil_lag1_nwat,oil history (lags),-,"oil volume of day t-1 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,7,oil_lag2_nwat,oil history (lags),-,"oil volume of day t-2 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,8,oil_lag3_nwat,oil history (lags),-,"oil volume of day t-3 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,9,oil_lag4_nwat,oil history (lags),-,"oil volume of day t-4 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,10,oil_lag5_nwat,oil history (lags),-,"oil volume of day t-5 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,11,oil_lag6_nwat,oil history (lags),-,"oil volume of day t-6 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,12,oil_lag7_nwat,oil history (lags),-,"oil volume of day t-7 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,13,oil_lag8_nwat,oil history (lags),-,"oil volume of day t-8 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,14,oil_lag9_nwat,oil history (lags),-,"oil volume of day t-9 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,15,oil_lag10_nwat,oil history (lags),-,"oil volume of day t-10 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,16,wat_lag1_nwat,water history (lags),-,"water volume of day t-1 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,17,wat_lag2_nwat,water history (lags),-,"water volume of day t-2 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,18,wat_lag3_nwat,water history (lags),-,"water volume of day t-3 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,19,wat_lag4_nwat,water history (lags),-,"water volume of day t-4 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,20,wat_lag5_nwat,water history (lags),-,"water volume of day t-5 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,21,wat_lag6_nwat,water history (lags),-,"water volume of day t-6 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,22,wat_lag7_nwat,water history (lags),-,"water volume of day t-7 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,23,wat_lag8_nwat,water history (lags),-,"water volume of day t-8 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,24,wat_lag9_nwat,water history (lags),-,"water volume of day t-9 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,25,wat_lag10_nwat,water history (lags),-,"water volume of day t-10 divided by the last water rate (a rate in Sm3 per 24 on-stream hours, floored at 1.0), capped at 10"
+combined_rf_wat,26,inj,field support,Sm3,water volume injected by F-4 + F-5 on that day
+combined_rf_wat,27,inj_7d,field support,Sm3,mean of the daily injected volumes of the previous 7 days
+combined_rf_wat,28,is_F-1 C,well indicator,0/1,1 if the day belongs to well F-1 C
+combined_rf_wat,29,is_F-11,well indicator,0/1,1 if the day belongs to well F-11
+combined_rf_wat,30,is_F-12,well indicator,0/1,1 if the day belongs to well F-12
+combined_rf_wat,31,is_F-14,well indicator,0/1,1 if the day belongs to well F-14
+combined_rf_wat,32,is_F-15 D,well indicator,0/1,1 if the day belongs to well F-15 D
